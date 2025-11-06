@@ -1,0 +1,15 @@
+esercizio-1/node_modules/
+r-p-s/node_modules/
+
+esercizio-1/dist/
+r-p-s/dist/
+esercizio-1/build/
+r-p-s/build/
+
+esercizio-1/coverage/
+r-p-s/coverage/
+
+esercizio-1/*.env
+r-p-s/*.env
+
+.idea
